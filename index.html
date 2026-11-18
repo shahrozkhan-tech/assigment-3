@@ -4,37 +4,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website - Home</title>
+  <meta name="theme-color" content="#172b35">
+  <title>Home — My Website</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f4f4;
-      color: #333;
-    }
-    header {
-      background: #0077b6;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;
-    }
-    .hero {
-      padding: 50px;
-      text-align: center;
-      background: #90e0ef;
-    }
-    footer {
-      text-align: center;
-      background: #03045e;
-      color: white;
-      padding: 15px;
-    }
+    :root{--ink:#172b35;--muted:#6b7b7e;--paper:#f4f2eb;--accent:#c9784d;--line:#dfe3dd}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px max(6vw,24px);background:#172b35;color:#f8f6ef}
+    header h1{margin:0;font-size:23px;letter-spacing:-.03em}
+    nav{display:flex;flex-wrap:wrap;gap:8px}
+    nav a{padding:10px 13px;border:1px solid #ffffff24;border-radius:3px;color:#f8f6ef;text-decoration:none;font:12px Arial,sans-serif;transition:background .2s,border-color .2s}
+    nav a:hover,nav a:focus-visible{background:#ffffff16;border-color:#e4ad85;outline:none}
+    .hero{position:relative;display:grid;align-content:center;min-height:min(65vh,560px);padding:72px max(8vw,28px);overflow:hidden;background:radial-gradient(circle at 82% 43%,#c9784d29 0 12%,transparent 12.2%),linear-gradient(112deg,#e5e9df,#f5f0e2 65%,#e8ded0)}
+    .hero:after{content:"";position:absolute;right:9%;top:15%;width:30vw;height:30vw;max-width:330px;max-height:330px;border:1px solid #172b3524;border-radius:50%;box-shadow:0 0 0 24px #172b3505,0 0 0 25px #172b3518}
+    .hero h2,.hero p{position:relative;z-index:1;max-width:590px}
+    .hero h2{margin:0 0 18px;font-size:clamp(44px,7vw,78px);line-height:1.02;font-weight:500;letter-spacing:-.055em}
+    .hero p{margin:0;color:var(--muted);font:16px/1.8 Arial,sans-serif}
+    footer{padding:22px max(6vw,24px);background:#172b35;color:#ced7d2;font:12px Arial,sans-serif}
+    footer p{margin:0}
+    @media(max-width:680px){header{align-items:flex-start;flex-direction:column}.hero{min-height:430px}.hero:after{right:-15%;top:12%;width:70vw;height:70vw;opacity:.65}}
   </style>
 </head>
 <body>
